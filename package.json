@@ -1,0 +1,43 @@
+{
+  "name": "credence-smart-contract",
+  "version": "1.0.0",
+  "description": "Credence - Employee Promise Tracking with Soulbound NFTs on Stacks",
+  "main": "index.js",
+  "scripts": {
+    "test": "clarinet test",
+    "test:verbose": "clarinet test --verbose",
+    "console": "clarinet console",
+    "deploy:testnet": "clarinet deploy --testnet",
+    "deploy:mainnet": "clarinet deploy --mainnet",
+    "check": "clarinet check",
+    "format": "clarinet format",
+    "lint": "clarinet lint"
+  },
+  "keywords": [
+    "stacks",
+    "blockchain",
+    "nft",
+    "soulbound",
+    "clarity",
+    "smart-contract",
+    "credence",
+    "promises",
+    "employee-tracking"
+  ],
+  "author": "Credence Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@hirosystems/clarinet": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/credence-app/smart-contract"
+  },
+  "bugs": {
+    "url": "https://github.com/credence-app/smart-contract/issues"
+  },
+  "homepage": "https://credence.app"
+}

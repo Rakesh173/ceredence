@@ -1,0 +1,18 @@
+[devnet]
+stacks_node_rpc_address = "http://localhost:20443"
+stacks_node_p2p_address = "localhost:20444"
+stacks_node_events_address = "ws://localhost:20443/events"
+stacks_burn_chain_api = "http://localhost:20443"
+stacks_burn_chain_ws = "ws://localhost:20443/events"
+stacks_burn_chain_db_path = "devnet/burnchain"
+stacks_burn_chain_peer_host = "127.0.0.1"
+stacks_burn_chain_peer_port = 18444
+stacks_burn_chain_rpc_port = 18443
+stacks_burn_chain_p2p_port = 18444
+stacks_burn_chain_events_port = 18443
+stacks_burn_chain_bootstrap_node = "127.0.0.1:18444"
+stacks_burn_chain_genesis = "devnet/chainstate"
+stacks_burn_chain_working_dir = "devnet"
+stacks_burn_chain_operating_mode = "testnet"
+stacks_burn_chain_chain_id = 2147483648
+stacks_burn_chain_marf = "devnet/chainstate/marf"
